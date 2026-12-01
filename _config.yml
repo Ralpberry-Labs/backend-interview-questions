@@ -1,0 +1,6 @@
+title: "Backend Interview Questions and Answers: APIs, Databases, Caching, Queues, Security and Scaling (2027)"
+description: "Backend interview questions and answers for 2027: HTTP, REST, GraphQL and gRPC API design, SQL, indexes, transactions, isolation levels, replication, sharding, Redis caching, Kafka and queues, OAuth and JWT, OWASP security, distributed systems and scaling."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

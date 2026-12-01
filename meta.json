@@ -1,0 +1,22 @@
+{
+  "description": "Backend interview questions and answers for 2027: HTTP, REST, GraphQL and gRPC API design, SQL, indexes, transactions, isolation levels, replication, sharding, Redis caching, Kafka and queues, OAuth and JWT, OWASP security, distributed systems and scaling.",
+  "topics": [
+    "backend",
+    "backend-interview-questions",
+    "interview-questions",
+    "api-design",
+    "rest-api",
+    "databases",
+    "sql",
+    "caching",
+    "redis",
+    "kafka",
+    "distributed-systems",
+    "system-design",
+    "web-security",
+    "interview-preparation",
+    "javascript",
+    "typescript"
+  ],
+  "pages": true
+}
